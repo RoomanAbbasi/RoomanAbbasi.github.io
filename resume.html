@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooman Abbasi — Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f8f8f8;
+    --text: #1a1a2e;
+    --muted: #4a4a5e;
+    --accent: #00b383;
+    --border: #e0e0e0;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .resume-header {
+    text-align: center;
+    margin-bottom: 32px;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 20px;
+  }
+
+  .name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+
+  .name span { color: var(--accent); }
+
+  .contact-line {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.85rem;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+    margin: 4px 0;
+  }
+
+  .contact-line a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .section-header {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--text);
+    margin-top: 24px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .entry {
+    margin-bottom: 16px;
+    page-break-inside: avoid;
+  }
+
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .entry-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+  }
+
+  .entry-date {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .entry-company {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+    letter-spacing: 0.04em;
+  }
+
+  .entry-bullets {
+    list-style: none;
+    padding-left: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .entry-bullets li {
+    margin-bottom: 6px;
+    color: var(--muted);
+    padding-left: 16px;
+    position: relative;
+  }
+
+  .entry-bullets li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: bold;
+  }
+
+  .entry-bullets strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .skill-category {
+    margin-bottom: 12px;
+  }
+
+  .skill-category-name {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .skills-list {
+    font-size: 0.95rem;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  .profile-text {
+    font-size: 0.95rem;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 0;
+  }
+
+  .profile-text strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  /* PRINT */
+  @media print {
+    body { padding: 20px; }
+    .section-header { page-break-after: avoid; }
+    .entry { page-break-inside: avoid; }
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 20px; }
+    .name { font-size: 1.6rem; }
+    .entry-header { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<div class="resume-header">
+  <div class="name">Rooman Abbasi<span>.</span></div>
+  <div class="contact-line">📍 Karachi, Pakistan • Open to Work</div>
+  <div class="contact-line">✉️ <a href="mailto:roomanabbasi2814@gmail.com">roomanabbasi2814@gmail.com</a> • 📱 <a href="tel:+923262929959">+92 326 292 9959</a></div>
+  <div class="contact-line">💼 <a href="https://linkedin.com/in/roomanabbasi" target="_blank">linkedin.com/in/roomanabbasi</a> • 🧑‍💻 <a href="https://github.com/roomanabbasi" target="_blank">github.com/roomanabbasi</a></div>
+</div>
+
+<div class="section-header">Profile</div>
+<p class="profile-text">
+Data Analyst and Software Engineering student with <strong>2+ years of hands-on experience</strong> transforming complex datasets into measurable business outcomes. Proven expertise building <strong>KPI dashboards, procurement analytics, and full-stack systems</strong> across cotton trading, e-commerce, and solar technology sectors. Strong track record of <strong>translating data into strategic decisions</strong> that drive profitability and operational efficiency.
+</p>
+
+<div class="section-header">Core Competencies</div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 0.95rem; color: var(--muted); line-height: 1.7;">
+  <div>
+    <strong style="color: var(--text);">Data & Analytics:</strong> Power BI, Pandas, NumPy, SQL, ETL, KPI Dashboards, Procurement Analytics
+  </div>
+  <div>
+    <strong style="color: var(--text);">Languages:</strong> Python, SQL, JavaScript, HTML/CSS
+  </div>
+  <div>
+    <strong style="color: var(--text);">Web & Mobile:</strong> React Native, NestJS, Shopify, Google Analytics
+  </div>
+  <div>
+    <strong style="color: var(--text);">Tools:</strong> Power BI, Excel, Google Analytics, Shopify Admin
+  </div>
+</div>
+
+<div class="section-header">Professional Experience</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <div class="entry-title">Junior Data Analyst</div>
+    <div class="entry-date">Feb 2024 – Apr 2026</div>
+  </div>
+  <div class="entry-company">Shoaib Enterprise · Cotton Trading Co. · Karachi</div>
+  <ul class="entry-bullets">
+    <li>Identified and quantified cost-reduction opportunities through <strong>Python (Pandas, NumPy) supply chain analysis</strong>, contributing to a <strong>PKR 400K–500K increase in annual profitability</strong>.</li>
+    <li>Designed and maintained <strong>interactive Power BI dashboards</strong> tracking purchasing trends, financial KPIs, and inventory performance — enabling data-driven procurement decisions.</li>
+    <li>Managed and analyzed <strong>inventory records and stock data</strong> to identify fast-moving items and flag slow-moving inventory for optimization.</li>
+    <li>Collaborated cross-functionally with <strong>procurement and finance teams</strong> to translate analytical insights into strategic recommendations and action plans.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <div class="entry-title">Shopify Store Manager & Web Executive</div>
+    <div class="entry-date">Jun 2022 – Jan 2024</div>
+  </div>
+  <div class="entry-company">Dress Code Clothing Brand · Karachi</div>
+  <ul class="entry-bullets">
+    <li>Built and optimized <strong>60% of the Shopify e-commerce platform</strong> — encompassing UI/UX design, page creation, feature testing, and user experience refinement.</li>
+    <li>Managed <strong>end-to-end customer workflows</strong> including order processing, payment reconciliation, and query resolution.</li>
+    <li>Leveraged <strong>Shopify and Google Analytics</strong> to monitor customer behavior, optimize product listings, and design targeted promotional campaigns.</li>
+  </ul>
+</div>
+
+<div class="section-header">Projects & Achievements</div>
+
+<div class="entry">
+  <div class="entry-title">Solar Flow — Smart Solar Management Platform</div>
+  <div class="entry-company">Final Year Project · 2025–Present</div>
+  <ul class="entry-bullets">
+    <li>Leading development of a <strong>cross-platform React Native mobile app</strong> and <strong>NestJS-based ERP desktop system</strong> for solar installation lifecycle management.</li>
+    <li>Implemented features: automated roof-area mapping, real-time fault detection, customer order tracking, and company-side resource management.</li>
+    <li><strong>Tech Stack:</strong> React Native, NestJS, JavaScript, HTML/CSS, PostgreSQL</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-title">Procurement Analytics Dashboard</div>
+  <div class="entry-company">Power BI, Python, SQL — Shoaib Enterprise</div>
+  <ul class="entry-bullets">
+    <li>Built interactive <strong>KPI dashboards</strong> tracking purchasing trends, financial performance, and inventory insights.</li>
+    <li>Directly enabled <strong>PKR 400K–500K in annual profitability improvements</strong> through data-driven procurement recommendations.</li>
+    <li><strong>Tech Stack:</strong> Power BI, Python (Pandas, NumPy), SQL</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-title">Dress Code E-Commerce Platform Redesign</div>
+  <div class="entry-company">Shopify, Google Analytics</div>
+  <ul class="entry-bullets">
+    <li>Designed and developed <strong>60% of the Shopify storefront</strong> including product pages, checkout flows, and analytics integration.</li>
+    <li>Implemented UI/UX improvements, inventory forecasting logic, and customer management workflows.</li>
+    <li>Improved store performance through data-driven insights and A/B testing.</li>
+  </ul>
+</div>
+
+<div class="section-header">Education</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <div class="entry-title">BS Software Engineering</div>
+    <div class="entry-date">In Progress (Semester 7)</div>
+  </div>
+  <div class="entry-company">Institute of Business Management (IoBM) · Karachi</div>
+  <ul class="entry-bullets">
+    <li><strong>GPA: 3.14 / 4.0</strong></li>
+  </ul>
+</div>
+
+<div class="section-header">Certifications & Learning</div>
+
+<div class="entry-bullets" style="list-style: none; padding: 0;">
+  <li style="padding-left: 0;"><strong style="color: var(--text);">Data Analysis with Python</strong> — IBM, Coursera</li>
+  <li style="padding-left: 0;"><strong style="color: var(--text);">Python for Data Science, AI & Development</strong> — IBM, Coursera</li>
+</div>
+
+<div class="section-header">Leadership & Recognition</div>
+
+<div class="entry-bullets" style="list-style: none; padding: 0;">
+  <li style="padding-left: 0;"><strong style="color: var(--text);">FIFA-23 Semi-Finalist</strong> — FAST University (Representing IoBM)</li>
+  <li style="padding-left: 0;"><strong style="color: var(--text);">School Football Captain</strong> — Championship Winner</li>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+ROOMAN ABBASI
+Karachi, Pakistan
+Email: roomanabbasi2814@gmail.com
+Phone: +92 326 292 9959
+LinkedIn: https://linkedin.com/in/roomanabbasi
+GitHub: https://github.com/roomanabbasi
+
+PROFILE
+Data Analyst and Software Engineering student with 2+ years of experience turning business data into measurable outcomes. Skilled in KPI dashboarding, procurement analytics, and full-stack solution support.
+
+EXPERIENCE
+Junior Data Analyst
+Shoaib Enterprise (Cotton Trading), Karachi
+Feb 2024 - Apr 2026
+- Identified cost reduction opportunities through Python-based supply chain analysis.
+- Contributed to PKR 400K-500K increase in annual profitability.
+- Built and maintained Power BI dashboards for purchasing, finance, and inventory KPIs.
+- Worked with procurement and finance teams to convert insights into action.
+
+Shopify Store Manager and Web Executive
+Dress Code Clothing Brand, Karachi
+Jun 2022 - Jan 2024
+- Built and optimized 60% of Shopify store pages and features.
+- Managed order workflows and customer interactions.
+- Used Shopify and Google Analytics to improve listing quality and campaign decisions.
+
+PROJECTS
+Solar Flow (Final Year Project)
+- Smart solar management platform with customer app and company ERP module.
+- Stack: React Native, NestJS, JavaScript, HTML/CSS.
+
+Procurement Analytics Dashboard
+- Interactive Power BI and Python dashboards for procurement and inventory.
+- Supported data-driven decisions tied to PKR 400K-500K annual impact.
+
+Dress Code E-Commerce
+- Designed and developed large portions of Shopify storefront and analytics setup.
+
+EDUCATION
+BS Software Engineering (In Progress)
+Institute of Business Management (IoBM), Karachi
+GPA: 3.14/4.0
+
+SKILLS
+- Python, SQL, JavaScript
+- Power BI, Pandas, NumPy, Excel
+- React Native, NestJS, HTML/CSS, Shopify
+- KPI Dashboards, ETL, Procurement Analytics
+
+CERTIFICATIONS
+- Data Analysis with Python (IBM, Coursera)
+- Python for Data Science, AI and Development (IBM, Coursera)
